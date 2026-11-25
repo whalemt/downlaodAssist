@@ -1,0 +1,9 @@
+# 本地下载直链，含时效签名和访问 IP，不提交
+sourceUrl.txt
+sourceUrl.local.txt
+
+# 下载产物与临时文件
+*.iso
+*.log
+*_parts/
+tmpFileParts/

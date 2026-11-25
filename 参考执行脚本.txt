@@ -1,0 +1,4 @@
+powershell -NoProfile -ExecutionPolicy Bypass -File "E:\download_soft\通用分段下载.ps1"
+
+
+后台挂法：`Start-Process powershell -ArgumentList '-NoProfile','-ExecutionPolicy','Bypass','-File','E:\download_soft\通用分段下载.ps1' -WindowStyle Hidden`
